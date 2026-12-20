@@ -1,0 +1,10 @@
+SHAH-MAAT LOGOS  (transparent PNG, 4096 x 4096)
+Upload the "brand" folder to the root of the Aspire-074/email-assets repo.
+
+Gold   (dark backgrounds)   https://raw.githubusercontent.com/Aspire-074/email-assets/main/brand/shahmaat-logo-gold.png
+Black  (light backgrounds)  https://raw.githubusercontent.com/Aspire-074/email-assets/main/brand/shahmaat-logo-black.png
+White  (dark / colour / photo backgrounds)  https://raw.githubusercontent.com/Aspire-074/email-assets/main/brand/shahmaat-logo-white.png
+Gold, email size (224 px, use in emails)  https://raw.githubusercontent.com/Aspire-074/email-assets/main/brand/shahmaat-logo-gold-email.png
+
+Email <img> tag:
+<img src="https://raw.githubusercontent.com/Aspire-074/email-assets/main/brand/shahmaat-logo-gold-email.png" width="56" height="56" alt="Shah-Maat" style="display:block; width:56px; height:56px; border:0;">
